@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body {
+    background-color:maroon;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+.ilya {
+    width: 600px;
+    height: 15px; 
+    background-color: yellow; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.as {
+    width: 90px;
+    height: 90px;
+    background-color: yellow; 
+    border-radius: 50%; 
+}
